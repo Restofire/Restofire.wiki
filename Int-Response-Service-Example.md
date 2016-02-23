@@ -1,0 +1,31 @@
+#Int Response Service Example
+##Response Contract
+```json
+123456789
+```
+
+##Service
+```swift
+import Reactofire
+import ReactiveCocoa
+
+class IntGETService: ReactofireProtocol {
+
+    var path: String = "56c2beee1200007b2473f19f"
+
+    func executeRequest() -> SignalProducer<Int, NSError> { 
+        return Reactofire().executeRequest(self)
+    }
+
+}
+```
+
+##Consuming
+```swift
+var value: Int!
+
+StringGETService().executeRequest()
+    .startWithNext {
+        value = $0
+    }
+```
