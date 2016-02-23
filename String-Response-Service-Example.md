@@ -22,10 +22,10 @@ class StringGETService: ReactofireProtocol {
 
 ##Consuming
 ```swift
-var string: String!
+var value: String!
 
 StringGETService().executeRequest()
     .startWithNext {
-        string = $0
+        value = $0
     }
 ```
