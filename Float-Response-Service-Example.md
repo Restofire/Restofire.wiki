@@ -24,7 +24,7 @@ class FloatGETService: ReactofireProtocol {
 ```swift
 var value: Float!
 
-StringGETService().executeRequest()
+FloatGETService().executeRequest()
     .startWithNext {
         value = $0
     }
