@@ -4,7 +4,7 @@
 "Reactofire is Awesome"
 ```
 
-##Service
+##Creating a Service
 ```swift
 import Reactofire
 import ReactiveCocoa
@@ -13,14 +13,14 @@ class StringGETService: ReactofireProtocol {
 
     var path: String = "56c2bcde120000022473f19b"
 
-    func executeRequest() -> SignalProducer<String, NSError> { 
+    func executeRequest() -> SignalProducer<String, NSError> {
         return Reactofire().executeRequest(self)
     }
 
 }
 ```
 
-##Consuming
+##Consuming the Service
 ```swift
 var value: String!
 

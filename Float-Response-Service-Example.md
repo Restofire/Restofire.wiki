@@ -4,7 +4,7 @@
 12345.6789
 ```
 
-##Service
+##Creating a Service
 ```swift
 import Reactofire
 import ReactiveCocoa
@@ -20,7 +20,7 @@ class FloatGETService: ReactofireProtocol {
 }
 ```
 
-##Consuming
+##Consuming the Service
 ```swift
 var value: Float!
 

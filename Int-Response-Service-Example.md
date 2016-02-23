@@ -4,7 +4,7 @@
 123456789
 ```
 
-##Service
+##Creating a Service
 ```swift
 import Reactofire
 import ReactiveCocoa
@@ -20,7 +20,7 @@ class IntGETService: ReactofireProtocol {
 }
 ```
 
-##Consuming
+##Consuming the Service
 ```swift
 var value: Int!
 
