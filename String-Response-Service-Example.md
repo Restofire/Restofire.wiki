@@ -1,4 +1,8 @@
 #String Response Service Example
+
+##API
+<http://www.mocky.io/v2/56c2bcde120000022473f19b>
+
 ##Response Contract
 ```json
 "Reactofire is Awesome"
