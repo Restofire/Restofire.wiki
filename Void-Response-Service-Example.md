@@ -1,4 +1,8 @@
-#Bool Response Service Example
+#Void Response Service Example
+
+##API
+<http://www.mocky.io/v2/56c31578120000743173f22e>
+
 ##Response Contract
 ```json
 {}
