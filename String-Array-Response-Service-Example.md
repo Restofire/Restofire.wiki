@@ -1,7 +1,7 @@
 #String Array Response Service Example
 
 ##API
-<http://www.mocky.io/v2/56c2c74d120000082673f1ae >
+<http://www.mocky.io/v2/56c2c74d120000082673f1ae>
 
 ##Response Contract
 ```json
