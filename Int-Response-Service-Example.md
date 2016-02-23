@@ -24,7 +24,7 @@ class IntGETService: ReactofireProtocol {
 ```swift
 var value: Int!
 
-StringGETService().executeRequest()
+IntGETService().executeRequest()
     .startWithNext {
         value = $0
     }
