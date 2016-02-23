@@ -1,4 +1,4 @@
-#String Array Response Service Example
+#Array Response Service Example
 
 ##API
 <http://www.mocky.io/v2/56c2c74d120000082673f1ae>
