@@ -10,16 +10,12 @@ true
 
 ##Creating a Service
 ```swift
-import Reactofire
-import ReactiveCocoa
+import Restofire
 
-class BoolGETService: ReactofireProtocol {
+class BoolGETService: RequestType {
 
+    typealias Model = Bool
     var path: String = "56c2be50120000842473f19e"
-
-    func executeRequest() -> SignalProducer<Bool, NSError> {
-        return Reactofire().executeRequest(self)
-    }
 
 }
 ```
@@ -28,8 +24,9 @@ class BoolGETService: ReactofireProtocol {
 ```swift
 var value: Bool!
 
-BoolGETService().executeRequest()
-    .startWithNext {
-        value = $0
-    }
+BoolGETService().executeRequest() {
+                    if let v = $0.value {
+                         value = v
+                    }
+                }
 ```
