@@ -10,17 +10,12 @@
 
 ##Creating a Service
 ```swift
-import Reactofire
-import ReactiveCocoa
+import Restofire
 
-class StringArrayGETService: ReactofireProtocol {
+class StringArrayGETService: RequestType {
 
+    typealias Model = [String]
     var path: String = "56c2c74d120000082673f1ae"
-
-    func executeRequest() -> SignalProducer<[String], NSError> {
-        return Reactofire().executeRequest(self)
-    }
-
 }
 ```
 
@@ -28,8 +23,9 @@ class StringArrayGETService: ReactofireProtocol {
 ```swift
 var value: [String]!
 
-StringArrayGETService().executeRequest()
-    .startWithNext {
-        value = $0
+StringArrayGETService().executeRequest() {
+    if let v = $0.value {
+        value = v
     }
+}
 ```
