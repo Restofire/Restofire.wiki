@@ -10,16 +10,12 @@
 
 ##Creating a Service
 ```swift
-import Reactofire
-import ReactiveCocoa
+import Restofire
 
-class IntGETService: ReactofireProtocol {
+class IntGETService: RequestType {
 
+    typealias Model = Int
     var path: String = "56c2beee1200007b2473f19f"
-
-    func executeRequest() -> SignalProducer<Int, NSError> { 
-        return Reactofire().executeRequest(self)
-    }
 
 }
 ```
@@ -28,8 +24,9 @@ class IntGETService: ReactofireProtocol {
 ```swift
 var value: Int!
 
-IntGETService().executeRequest()
-    .startWithNext {
-        value = $0
+IntGETService().executeRequest() {
+    if let v = $0.value {
+        value = v
     }
+}
 ```
