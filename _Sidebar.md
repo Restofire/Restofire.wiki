@@ -1,9 +1,3 @@
-## Installation
-
-* [CocoaPods](https://github.com/Restofire/Restofire/wiki/Installation-Guide#cocoapods)
-* [Carthage](https://github.com/Restofire/Restofire/wiki/Installation-Guide#carthage)
-* [Swift Package Manager](https://github.com/Restofire/Restofire/wiki/Installation-Guide#swift-package-manager)
-
 ## Examples
 
 * [String Response Service](https://github.com/Restofire/Restofire/wiki/String-Response-Service-Example)
