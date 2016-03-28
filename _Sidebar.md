@@ -12,5 +12,5 @@
 * [Bool Response Service](https://github.com/Restofire/Restofire/wiki/Bool-Response-Service-Example)
 * [Void Response Service](https://github.com/Restofire/Restofire/wiki/Void-Response-Service-Example)
 * [Array Response Service](https://github.com/Restofire/Restofire/wiki/Array-Response-Service-Example)
-* [Gloss Response Service](https://github.com/Restofire/Restofire/wiki/JSON-Response-Service-Example)
-* [Gloss Array Response Service](https://github.com/Restofire/Restofire/wiki/JSON-Array-Response-Service-Example)
+* [JSON Response Service](https://github.com/Restofire/Restofire/wiki/JSON-Response-Service-Example)
+* [JSON Array Response Service](https://github.com/Restofire/Restofire/wiki/JSON-Array-Response-Service-Example)
