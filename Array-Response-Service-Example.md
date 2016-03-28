@@ -16,6 +16,7 @@ class StringArrayGETService: RequestType {
 
     typealias Model = [String]
     var path: String = "56c2c74d120000082673f1ae"
+
 }
 ```
 
