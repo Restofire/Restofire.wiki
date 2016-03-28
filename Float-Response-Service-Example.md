@@ -10,16 +10,12 @@
 
 ##Creating a Service
 ```swift
-import Reactofire
-import ReactiveCocoa
+import Restofire
 
-class FloatGETService: ReactofireProtocol {
+class FloatGETService: RequestType {
 
+    typealias Model = Float
     var path: String = "56c2bfd61200006c2473f1a0"
-
-    func executeRequest() -> SignalProducer<Float, NSError> { 
-        return Reactofire().executeRequest(self)
-    }
 
 }
 ```
@@ -28,8 +24,9 @@ class FloatGETService: ReactofireProtocol {
 ```swift
 var value: Float!
 
-FloatGETService().executeRequest()
-    .startWithNext {
-        value = $0
+FloatGETService().executeRequest() {
+    if let v = $0.value {
+        value = v
     }
+}
 ```
