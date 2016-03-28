@@ -10,16 +10,12 @@
 
 ##Creating a Service
 ```swift
-import Reactofire
-import ReactiveCocoa
+import Restofire
 
-class VoidGETService: ReactofireProtocol {
+class VoidGETService: RequestType {
 
+    typealias Model = [String: AnyObject]
     var path: String = "56c31578120000743173f22e"
-
-    func executeRequest() -> SignalProducer<NSDictionary, NSError> {
-        return Reactofire().executeRequest(self)
-    }
 
 }
 ```
@@ -28,8 +24,9 @@ class VoidGETService: ReactofireProtocol {
 ```swift
 var value: NSDictionary!
 
-VoidGETService().executeRequest()
-    .startWithNext {
-        value = $0
+VoidGETService().executeRequest() {
+    if let v = $0.value {
+        value = v
     }
+}
 ```
