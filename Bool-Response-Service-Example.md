@@ -25,8 +25,8 @@ class BoolGETService: RequestType {
 var value: Bool!
 
 BoolGETService().executeRequest() {
-                    if let v = $0.value {
-                         value = v
-                    }
-                }
+    if let value = $0.value {
+        value = value
+    }
+}
 ```
