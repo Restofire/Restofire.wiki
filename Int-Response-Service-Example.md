@@ -12,9 +12,8 @@
 ```swift
 import Restofire
 
-class IntGETService: RequestType {
+class IntGETService: Requestable {
 
-    typealias Model = Int
     var path: String = "56c2beee1200007b2473f19f"
 
 }
@@ -24,8 +23,8 @@ class IntGETService: RequestType {
 ```swift
 var value: Int!
 
-IntGETService().executeRequest() {
-    if let v = $0.value {
+IntGETService().executeTask() {
+    if let v = $0.result.value as? Int {
         value = v
     }
 }
