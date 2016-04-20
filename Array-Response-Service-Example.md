@@ -12,9 +12,8 @@
 ```swift
 import Restofire
 
-class StringArrayGETService: RequestType {
+class StringArrayGETService: Requestable {
 
-    typealias Model = [String]
     var path: String = "56c2c74d120000082673f1ae"
 
 }
@@ -24,8 +23,8 @@ class StringArrayGETService: RequestType {
 ```swift
 var value: [String]!
 
-StringArrayGETService().executeRequest() {
-    if let v = $0.value {
+StringArrayGETService().executeTask() {
+    if let v = $0.result.value as? [String] {
         value = v
     }
 }
