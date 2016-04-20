@@ -15,9 +15,8 @@
 ```swift
 import Restofire
 
-class PersonGETService: RequestType {
+class PersonGETService: Requestable {
 
-    typealias Model = [String: AnyObject]
     var path: String = "56c2cc70120000c12673f1b5"
 
 }
@@ -27,8 +26,8 @@ class PersonGETService: RequestType {
 ```swift
 var value: [String: AnyObject]!
 
-PersonGETService().executeRequest() {
-    if let v = $0.value {
+PersonGETService().executeTask() {
+    if let v = $0.result.value as? [String: AnyObject] {
         value = v
     }
 }
