@@ -32,7 +32,7 @@ class PersonArrayGETService: Requestable {
 ```swift
 var value: [[String: AnyObject]]!
 
-PersonArrayGETService().executeRequest() {
+PersonArrayGETService().executeTask() {
     if let v = $0.result.value as? [[String: AnyObject]] {
         value = v
     }
