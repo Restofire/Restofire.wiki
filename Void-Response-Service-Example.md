@@ -24,8 +24,8 @@ class VoidGETService: RequestType {
 ```swift
 var value: NSDictionary!
 
-VoidGETService().executeRequest() {
-    if let v = $0.value {
+VoidGETService().executeTask() {
+    if let v = $0.result.value as? NSDictionary {
         value = v
     }
 }
