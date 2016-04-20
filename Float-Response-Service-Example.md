@@ -12,7 +12,7 @@
 ```swift
 import Restofire
 
-class FloatGETService: RequestType {
+class FloatGETService: Requestable {
 
     typealias Model = Float
     var path: String = "56c2bfd61200006c2473f1a0"
@@ -24,8 +24,8 @@ class FloatGETService: RequestType {
 ```swift
 var value: Float!
 
-FloatGETService().executeRequest() {
-    if let v = $0.value {
+FloatGETService().executeTask() {
+    if let v = $0.result.value as? Float {
         value = v
     }
 }
