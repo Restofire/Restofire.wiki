@@ -12,9 +12,8 @@
 ```swift
 import Restofire
 
-class VoidGETService: RequestType {
+class VoidGETService: Requestable {
 
-    typealias Model = [String: AnyObject]
     var path: String = "56c31578120000743173f22e"
 
 }
@@ -22,10 +21,10 @@ class VoidGETService: RequestType {
 
 ##Consuming the Service
 ```swift
-var value: NSDictionary!
+var value: [String: AnyObject]!
 
 VoidGETService().executeTask() {
-    if let v = $0.result.value as? NSDictionary {
+    if let v = $0.result.value as? [String: AnyObject] {
         value = v
     }
 }
