@@ -23,7 +23,7 @@ class StringGETService: Requestable {
 ```swift
 var value: String!
 
-StringGETService().executeRequest() {
+StringGETService().executeTask() {
     if let v = $0.result.value as? String {
         value = v
     }
