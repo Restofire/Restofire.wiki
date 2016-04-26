@@ -14,6 +14,7 @@ import Restofire
 
 class StringGETService: Requestable {
 
+    typealias Model = String
     var path: String = "56c2bcde120000022473f19b"
 
 }
@@ -24,7 +25,7 @@ class StringGETService: Requestable {
 var value: String!
 
 StringGETService().executeTask() {
-    if let v = $0.result.value as? String {
+    if let v = $0.result.value {
         value = v
     }
 }
