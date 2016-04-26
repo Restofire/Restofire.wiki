@@ -17,6 +17,7 @@ import Restofire
 
 class PersonGETService: Requestable {
 
+    typealias Model = [String: AnyObject]
     var path: String = "56c2cc70120000c12673f1b5"
 
 }
@@ -27,7 +28,7 @@ class PersonGETService: Requestable {
 var value: [String: AnyObject]!
 
 PersonGETService().executeTask() {
-    if let v = $0.result.value as? [String: AnyObject] {
+    if let v = $0.result.value {
         value = v
     }
 }
