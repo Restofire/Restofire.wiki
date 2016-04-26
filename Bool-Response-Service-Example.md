@@ -14,6 +14,7 @@ import Restofire
 
 class BoolGETService: Requestable {
 
+    typealias Model = Bool
     var path: String = "56c2be50120000842473f19e"
 
 }
@@ -24,7 +25,7 @@ class BoolGETService: Requestable {
 var value: Bool!
 
 BoolGETService().executeTask() {
-    if let v = $0.result.value as? Bool {
+    if let v = $0.result.value {
         v = value
     }
 }
