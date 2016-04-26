@@ -14,6 +14,7 @@ import Restofire
 
 class IntGETService: Requestable {
 
+    typealias Model = Int
     var path: String = "56c2beee1200007b2473f19f"
 
 }
@@ -24,7 +25,7 @@ class IntGETService: Requestable {
 var value: Int!
 
 IntGETService().executeTask() {
-    if let v = $0.result.value as? Int {
+    if let v = $0.result.value {
         value = v
     }
 }
