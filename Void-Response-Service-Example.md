@@ -14,6 +14,7 @@ import Restofire
 
 class VoidGETService: Requestable {
 
+    typealias Model = [String: AnyObject]
     var path: String = "56c31578120000743173f22e"
 
 }
@@ -24,7 +25,7 @@ class VoidGETService: Requestable {
 var value: [String: AnyObject]!
 
 VoidGETService().executeTask() {
-    if let v = $0.result.value as? [String: AnyObject] {
+    if let v = $0.result.value {
         value = v
     }
 }
